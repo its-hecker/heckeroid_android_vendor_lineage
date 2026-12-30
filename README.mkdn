@@ -1,26 +1,32 @@
-LineageOS
-===========
+# Heckeroid OS — `vendor/lineage`
 
-Getting started
----------------
+Fork of [`LineageOS/android_vendor_lineage`](https://github.com/LineageOS/android_vendor_lineage) (`lineage-24.0`) tracked by **Heckeroid OS**.
 
-Please see the [LineageOS Wiki](https://wiki.lineageos.org/) for building instructions, by device.
+| Field | Value |
+| :--- | :--- |
+| **Upstream Base** | [`LineageOS/android_vendor_lineage`](https://github.com/LineageOS/android_vendor_lineage) (`lineage-24.0`) |
+| **Branch** | `lineage-24.0` |
+| **Checkout Path** | `vendor/lineage` |
+| **Manifest** | [`its-hecker/heckeroid_android`](https://github.com/its-hecker/heckeroid_android) |
 
+---
 
-Submitting patches
-------------------
-Patches are always welcome! Please submit your patches via LineageOS Gerrit!
+## Current Status
 
-Simply follow our guide on [how to submit patches](https://wiki.lineageos.org/submitting-patch-howto.html).
+This branch currently matches upstream **`LineageOS/android_vendor_lineage` (`lineage-24.0`)**. It is tracked in [`its-hecker/heckeroid_android`](https://github.com/its-hecker/heckeroid_android) so future Heckeroid OS build/config overrides can land cleanly if needed.
 
-To view the status of your and others' patches, visit [LineageOS Gerrit Code Review](https://review.lineageos.org/).
+Heckeroid OS product definitions (`heckeroid_coral.mk`), branding properties, overlays, and custom `bootanimation.zip` (`TARGET_BOOTANIMATION`) live in [`its-hecker/Heckeroid-OS`](https://github.com/its-hecker/Heckeroid-OS) (`vendor/hecker/floral/suite`) and inherit `vendor/lineage/config/common_full_phone.mk`.
 
+---
 
-Buildbot
---------
+## Related Repositories
 
-All supported devices are built weekly and periodically as changes are committed to ensure the source trees remain buildable.
+- [`Heckeroid-OS`](https://github.com/its-hecker/Heckeroid-OS) — Hub README, suite app, and `heckeroid_coral.mk`
+- [`heckeroid_android`](https://github.com/its-hecker/heckeroid_android) — Top-level manifest
+- [`Heckeroid-OS-Coral-Local-Manifest`](https://github.com/its-hecker/Heckeroid-OS-Coral-Local-Manifest) — `coral` local manifest & build script
 
-You can view the current build statuses at [LineageOS Buildkite](https://buildkite.com/lineageos).
+---
 
-Builds produced weekly by the buildbot can be downloaded from [LineageOS downloads](https://download.lineageos.org/).
+## Credits
+
+Based on [`LineageOS/android_vendor_lineage`](https://github.com/LineageOS/android_vendor_lineage).
